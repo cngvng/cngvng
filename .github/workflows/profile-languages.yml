@@ -1,4 +1,4 @@
-name: Update profile activity and languages
+name: Update profile activity, projects and languages
 
 on:
   workflow_dispatch:
@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - profile.config.json
+      - scripts/build-profile-svgs.mjs
+      - scripts/update-projects.mjs
       - scripts/update-languages.mjs
       - scripts/update-activity.mjs
       - .github/workflows/profile-languages.yml
@@ -29,12 +31,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Rebuild core Builder & AI Companion SVGs
+        run: node scripts/build-profile-svgs.mjs
+      - name: Fetch configured & topic-tagged Open-Source repos and render cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+        run: node scripts/update-projects.mjs
       - name: Fetch public repository languages and render cards
         env:
           GH_TOKEN: ${{ github.token }}
           GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
         run: node scripts/update-languages.mjs
-      - name: Fetch contribution calendar and render compact activity cards
+      - name: Fetch contribution calendar and render Builder telemetry HUD
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/update-activity.mjs
@@ -42,9 +51,9 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/languages.json assets/languages-*.svg assets/activity.json assets/activity-*.svg
+          git add README.md assets/hero-*.svg assets/pill-*.svg assets/nexus-*.svg assets/stack-*.svg assets/footer-*.svg assets/divider-*.svg assets/header-oss-*.svg assets/repo-*.svg assets/projects.json assets/languages.json assets/languages-*.svg assets/activity.json assets/activity-*.svg
           if ! git diff --cached --quiet; then
-            git commit -m 'chore: refresh profile activity and languages'
+            git commit -m 'chore: refresh profile telemetry and open-source builds'
             git pull --rebase origin main
             git push
           fi

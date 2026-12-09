@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img" aria-labelledby="stk-t stk-d">
+  <title id="stk-t">Core Engineering Stack &amp; Builder Principles</title>
+  <desc id="stk-d">Four-layer AI engineering stack covering Agentic Systems, 3D Vision Models, Self-Hosted Serving Infrastructure, and Interactive Web Tooling.</desc>
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <pattern id="sdots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#38BDF8" fill-opacity="0.06"/>
+    </pattern>
+    <clipPath id="sclip"><rect x="1" y="1" width="958" height="336" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#sclip)">
+    <rect width="960" height="338" fill="url(#sbg)"/>
+    <rect width="960" height="338" fill="url(#sdots)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="958.5" height="336.5" rx="16" fill="none" stroke="#1E2D45" stroke-width="1.2"/>
+  <g fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.72" stroke-linecap="square">
+    <path d="M9 20V9H20"/>
+    <path d="M940 9H951V20"/>
+    <path d="M9 318V329H20"/>
+    <path d="M940 329H951V318"/>
+  </g>
+
+  <g font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace">
+    <text x="28" y="32" fill="#38BDF8" font-size="11" font-weight="700" letter-spacing="1.5">[ ARSENAL // CORE STACK &amp; PLAYBOOK ]</text>
+    <text x="932" y="32" text-anchor="end" fill="#64748B" font-size="9.8" font-weight="600">END-TO-END AI SYSTEMS ARCHITECTURE</text>
+  </g>
+
+  <g>
+      <rect x="28" y="54" width="442" height="100" rx="11" fill="#11192B" stroke="#1E2D45" stroke-width="1.15"/>
+      <rect x="40" y="55" width="84" height="2" rx="1" fill="#E07A5F" fill-opacity="0.85"/>
+      <rect x="42" y="68" width="26" height="17" rx="4.5" fill="#E07A5F" fill-opacity="0.18"/>
+      <text x="55" y="79.8" text-anchor="middle" fill="#E07A5F" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="700">L1</text>
+      <text x="76" y="80.2" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.6">AGENTIC &amp; LLM SYSTEMS</text>
+      <rect x="42" y="100" width="171" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="127.5" y="113.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Multi-Agent Orchestration</text>
+      <rect x="219" y="100" width="121" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="279.5" y="113.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Mixture-of-Agents</text>
+      <rect x="346" y="100" width="103" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="397.5" y="113.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Tool Use &amp; MCP</text>
+      <rect x="42" y="124" width="115" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="99.5" y="137.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Graph-Guided RAG</text>
+      <rect x="163" y="124" width="103" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="214.5" y="137.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Eval Harnesses</text>
+    </g>
+  <g>
+      <rect x="490" y="54" width="442" height="100" rx="11" fill="#11192B" stroke="#1E2D45" stroke-width="1.15"/>
+      <rect x="502" y="55" width="84" height="2" rx="1" fill="#38BDF8" fill-opacity="0.85"/>
+      <rect x="504" y="68" width="26" height="17" rx="4.5" fill="#38BDF8" fill-opacity="0.18"/>
+      <text x="517" y="79.8" text-anchor="middle" fill="#38BDF8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="700">L2</text>
+      <text x="538" y="80.2" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.6">MODELS &amp; 3D VISION</text>
+      <rect x="504" y="100" width="59" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="533.5" y="113.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">PyTorch</text>
+      <rect x="569" y="100" width="121" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="629.5" y="113.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Foundation Models</text>
+      <rect x="696" y="100" width="115" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="753.5" y="113.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">3D CT / MRI VLMs</text>
+      <rect x="504" y="124" width="146" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="577" y="137.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Multimodal &amp; Temporal</text>
+      <rect x="656" y="124" width="115" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="713.5" y="137.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Knowledge Graphs</text>
+    </g>
+  <g>
+      <rect x="28" y="166" width="442" height="100" rx="11" fill="#11192B" stroke="#1E2D45" stroke-width="1.15"/>
+      <rect x="40" y="167" width="84" height="2" rx="1" fill="#818CF8" fill-opacity="0.85"/>
+      <rect x="42" y="180" width="26" height="17" rx="4.5" fill="#818CF8" fill-opacity="0.18"/>
+      <text x="55" y="191.8" text-anchor="middle" fill="#818CF8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="700">L3</text>
+      <text x="76" y="192.2" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.6">SERVING &amp; INFRA</text>
+      <rect x="42" y="212" width="152" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="118" y="225.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Self-Hosted LLM (vLLM)</text>
+      <rect x="200" y="212" width="59" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="229.5" y="225.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">FastAPI</text>
+      <rect x="265" y="212" width="53" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="291.5" y="225.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Docker</text>
+      <rect x="324" y="212" width="47" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="347.5" y="225.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Linux</text>
+      <rect x="42" y="236" width="121" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="102.5" y="249.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">uv · Automated CI</text>
+    </g>
+  <g>
+      <rect x="490" y="166" width="442" height="100" rx="11" fill="#11192B" stroke="#1E2D45" stroke-width="1.15"/>
+      <rect x="502" y="167" width="84" height="2" rx="1" fill="#34D399" fill-opacity="0.85"/>
+      <rect x="504" y="180" width="26" height="17" rx="4.5" fill="#34D399" fill-opacity="0.18"/>
+      <text x="517" y="191.8" text-anchor="middle" fill="#34D399" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="700">L4</text>
+      <text x="538" y="192.2" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.6">WEB &amp; INTERACTIVE</text>
+      <rect x="504" y="212" width="53" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="530.5" y="225.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Python</text>
+      <rect x="563" y="212" width="140" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="633" y="225.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">TypeScript · Node.js</text>
+      <rect x="709" y="212" width="97" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="757.5" y="225.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Astro · React</text>
+      <rect x="812" y="212" width="109" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="866.5" y="225.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">Rive · Tailwind</text>
+      <rect x="504" y="236" width="84" height="20" rx="5" fill="#152036" stroke="#253756" stroke-width="0.85"/>
+      <text x="546" y="249.4" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="600">SQL · Shell</text>
+    </g>
+  <rect x="28" y="282" width="904" height="36" rx="10" fill="#0C1220" stroke="#1E2D45"/>
+      <circle cx="46" cy="300" r="3" fill="#E07A5F"/>
+      <text x="56" y="303.5" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.8" font-weight="600">SYSTEMS OVER DEMOS <tspan fill="#64748B">(typed · uv CI)</tspan></text>
+      <circle cx="348" cy="300" r="3" fill="#38BDF8"/>
+      <text x="358" y="303.5" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.8" font-weight="600">EVIDENCE-GROUNDED <tspan fill="#64748B">(KG + 3D alignment)</tspan></text>
+      <circle cx="672" cy="300" r="3" fill="#34D399"/>
+      <text x="682" y="303.5" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.8" font-weight="600">SHIP DAILY <tspan fill="#64748B">(live API telemetry)</tspan></text>
+</svg>

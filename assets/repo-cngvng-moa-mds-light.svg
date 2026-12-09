@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="156" viewBox="0 0 960 156" role="img" aria-labelledby="p0-t p0-d">
+  <title id="p0-t">MoA-MDS (cngvng/MoA-MDS)</title>
+  <desc id="p0-d">Training-free Mixture-of-Agents + Knowledge-Graph fusion for multi-document synthesis.</desc>
+  <defs>
+    <linearGradient id="p0-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="100%" stop-color="#F1F5FC"/>
+    </linearGradient>
+    <linearGradient id="p0-top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C85A3B" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#C85A3B" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#C85A3B" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="p0-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#0284C7" fill-opacity="0.065"/>
+    </pattern>
+    <filter id="p0-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="p0-clip"><rect x="1" y="1" width="958" height="154" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#p0-clip)">
+    <rect width="960" height="156" fill="url(#p0-bg)"/>
+    <rect width="960" height="156" fill="url(#p0-dots)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="958.5" height="154.5" rx="16" fill="none" stroke="#D4DFEE" stroke-width="1.2"/>
+  <rect x="20" y="1" width="320" height="2.2" rx="1.1" fill="url(#p0-top)"/>
+  <g fill="none" stroke="#C85A3B" stroke-width="1.5" stroke-opacity="0.72" stroke-linecap="square">
+    <path d="M9 20V9H20"/>
+    <path d="M940 9H951V20"/>
+    <path d="M9 136V147H20"/>
+    <path d="M940 147H951V136"/>
+  </g>
+
+  <!-- Left 68%: Repo Identity, Tagline, Chips & Live GitHub Metadata -->
+  <g font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace">
+    <rect x="28" y="20" width="256" height="21" rx="5" fill="#C85A3B" fill-opacity="0.12"/>
+    <text x="39" y="34" fill="#C85A3B" font-size="9.8" font-weight="700" letter-spacing="0.8">MULTI-AGENT ENGINE · SPRINGER NCA Q1</text>
+    <text x="662" y="34" text-anchor="end" fill="#64748B" font-size="9.8" font-weight="600">Python  ·  MIT  ·  UPDATED 2026-10-21</text>
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <text x="28" y="70" fill="#0F172A" font-size="24" font-weight="800" letter-spacing="-0.5">MoA-MDS<tspan dx="12" dy="-1" fill="#C85A3B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0">cngvng/MoA-MDS ↗</tspan></text>
+    <text x="28" y="95" fill="#475569" font-size="13.4">Training-free Mixture-of-Agents + Knowledge-Graph fusion for multi-document synthesis.</text>
+  </g>
+
+  <!-- Tech Stack Chips -->
+  <rect x="28" y="112" width="61" height="24" rx="6" fill="#EEF4FC" stroke="#CBD5E1" stroke-width="0.95"/>
+    <text x="58.5" y="127.5" text-anchor="middle" fill="#0F172A" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600">Python</text>
+    <rect x="97" y="112" width="137" height="24" rx="6" fill="#EEF4FC" stroke="#CBD5E1" stroke-width="0.95"/>
+    <text x="165.5" y="127.5" text-anchor="middle" fill="#0F172A" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600">Mixture-of-Agents</text>
+    <rect x="242" y="112" width="124" height="24" rx="6" fill="#EEF4FC" stroke="#CBD5E1" stroke-width="0.95"/>
+    <text x="304" y="127.5" text-anchor="middle" fill="#0F172A" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600">Knowledge Graph</text>
+    <rect x="374" y="112" width="75" height="24" rx="6" fill="#EEF4FC" stroke="#CBD5E1" stroke-width="0.95"/>
+    <text x="411.5" y="127.5" text-anchor="middle" fill="#0F172A" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600">uv · MIT</text>
+
+  <!-- Right 32%: Live Futuristic Animated Visualizer Bay -->
+  <g transform="translate(682, 20)">
+    <g>
+      <rect x="0" y="0" width="258" height="116" rx="10" fill="#0B101B" stroke="#263652" stroke-width="1"/>
+      <text x="12" y="17" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="1">MOA-FUSION // LIVE GRAPH</text>
+      <circle cx="244" cy="14" r="2.6" fill="#34D399" class="pulse"/>
+
+      <!-- Left 3 Agent Nodes -> Central Reactor -> Synthesized Output -->
+      <path d="M40 42 C82 42, 92 64, 134 64" fill="none" stroke="#C85A3B" stroke-opacity="0.45" stroke-width="1.3"/>
+      <path d="M40 66 C82 66, 92 64, 134 64" fill="none" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.3"/>
+      <path d="M40 90 C82 90, 92 64, 134 64" fill="none" stroke="#4F46E5" stroke-opacity="0.45" stroke-width="1.3"/>
+      <path d="M134 64 L218 64" fill="none" stroke="#0EA5E9" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="4 4"/>
+
+      <!-- Travelling Agent Signal Packets -->
+      <circle r="3" fill="#C85A3B" filter="url(#p0-glow)">
+        <animateMotion dur="2.1s" repeatCount="indefinite" path="M40 42 C82 42, 92 64, 134 64"/>
+      </circle>
+      <circle r="3" fill="#0EA5E9" filter="url(#p0-glow)">
+        <animateMotion dur="2.1s" begin="0.7s" repeatCount="indefinite" path="M40 66 C82 66, 92 64, 134 64"/>
+      </circle>
+      <circle r="3" fill="#4F46E5" filter="url(#p0-glow)">
+        <animateMotion dur="2.1s" begin="1.4s" repeatCount="indefinite" path="M40 90 C82 90, 92 64, 134 64"/>
+      </circle>
+      <circle r="3.2" fill="#059669" filter="url(#p0-glow)">
+        <animateMotion dur="1.8s" begin="0.5s" repeatCount="indefinite" path="M134 64 L218 64"/>
+      </circle>
+
+      <!-- Agent Nodes -->
+      <rect x="16" y="33" width="24" height="18" rx="5" fill="#172338" stroke="#C85A3B" stroke-width="1.1"/>
+      <text x="28" y="45" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="700">A1</text>
+
+      <rect x="16" y="57" width="24" height="18" rx="5" fill="#172338" stroke="#0284C7" stroke-width="1.1"/>
+      <text x="28" y="69" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="700">A2</text>
+
+      <rect x="16" y="81" width="24" height="18" rx="5" fill="#172338" stroke="#4F46E5" stroke-width="1.1"/>
+      <text x="28" y="93" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="700">KG</text>
+
+      <!-- Central Fusion Core -->
+      <circle cx="134" cy="64" r="21" fill="none" stroke="#C85A3B" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 4">
+        <animateTransform attributeName="transform" type="rotate" from="0 134 64" to="360 134 64" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="134" cy="64" r="13" fill="#131F34" stroke="#0EA5E9" stroke-width="1.4"/>
+      <circle cx="134" cy="64" r="5" fill="#C85A3B">
+        <animate attributeName="r" values="4.2;6.2;4.2" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Output Synthesis Block -->
+      <rect x="206" y="46" width="38" height="36" rx="7" fill="#122429" stroke="#059669" stroke-width="1.2"/>
+      <line x1="213" y1="57" x2="237" y2="57" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="213" y1="64" x2="233" y2="64" stroke="#7DD3FC" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="213" y1="71" x2="229" y2="71" stroke="#C85A3B" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="134" y="106" text-anchor="middle" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8">MULTI-AGENT → KG FUSION → SYNTHESIS</text>
+    </g>
+  </g>
+</svg>

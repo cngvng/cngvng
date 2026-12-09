@@ -11,5 +11,29 @@
     "cngvng/cngvng",
     "cngvng/cngvng.github.io"
   ],
-  "maxLanguages": 6
+  "maxLanguages": 6,
+  "featuredRepos": {
+    "autoDiscoverTopic": "profile-showcase",
+    "maxItems": 6,
+    "manual": [
+      "cngvng/MoA-MDS",
+      "cngvng/BERT-VBD"
+    ],
+    "overrides": {
+      "cngvng/MoA-MDS": {
+        "badge": "MULTI-AGENT ENGINE · SPRINGER NCA Q1",
+        "tagline": "Training-free Mixture-of-Agents + Knowledge-Graph fusion for multi-document synthesis.",
+        "accent": "claude",
+        "visual": "agents",
+        "chips": ["Python", "Mixture-of-Agents", "Knowledge Graph", "uv · MIT"]
+      },
+      "cngvng/BERT-VBD": {
+        "badge": "TRANSFORMER NLP · OPEN SOURCE",
+        "tagline": "Transformer-based NLP pipeline for Vietnamese text modeling and reproducible benchmarks.",
+        "accent": "arcane",
+        "visual": "transformer",
+        "chips": ["Python", "PyTorch", "Transformers", "Vietnamese NLP"]
+      }
+    }
+  }
 }

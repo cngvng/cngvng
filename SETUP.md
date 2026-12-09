@@ -4,14 +4,26 @@ Repo này là profile GitHub, không phải source website. README xuất hiện
 
 ## 1. Profile hoạt động như thế nào?
 
-- `README.md`: bio, research directions, paper/code và liên hệ.
-- `assets/research-header.svg`: banner vector, chỉnh được text/màu/bố cục.
-- `profile.config.json`: tài khoản, organization, repo loại trừ và public/private.
-- `scripts/update-languages.mjs`: đọc GitHub Linguist qua GitHub CLI, phân trang đầy đủ, cộng byte và tạo card sáng/tối cùng JSON kiểm tra.
-- `scripts/update-activity.mjs`: đọc contribution calendar từng năm kể từ khi tạo tài khoản, tính streak và tạo một khối activity có đồ thị 90 ngày. Không phụ thuộc endpoint streak bên ngoài.
-- `.github/workflows/profile-languages.yml`: refresh mỗi ngày khoảng 09:17 giờ Việt Nam hoặc chạy thủ công; GitHub cron có thể chạy trễ.
+- `README.md`: trang Builder Profile (không phải CV học thuật — portfolio học thuật nằm riêng tại [cngvng.github.io](https://cngvng.github.io)), tự động thích ứng GitHub Dark/Light/Mobile qua `<picture>` trên một lưới `960px` đồng nhất từ trên xuống dưới.
+- `scripts/build-profile-svgs.mjs`: sinh bộ SVG cốt lõi theo phong cách Claude Code AI Companion (`CNG-01`) × 3D Holographic Research Nexus × Antigravity (`assets/hero-*.svg`, `assets/pill-*.svg`, `assets/nexus-*.svg`, `assets/stack-*.svg`, `assets/footer-*.svg`, `assets/divider-*.svg`) có hỗ trợ `@media (prefers-reduced-motion: reduce)`.
+- `scripts/update-projects.mjs`: tự động đọc `profile.config.json` (`featuredRepos.manual` + quét repo public có topic `profile-showcase`), lấy metadata thật từ GitHub API, sinh card full-width có animation AI riêng cho từng repo (`assets/repo-*.svg`) và tự cập nhật khối `<!-- OPEN_SOURCE_SHOWCASE:START -->` trong `README.md`.
+- `profile.config.json`: cấu hình tài khoản, organization, danh sách repo nổi bật (`featuredRepos`), và tùy chọn tự động nhận diện theo GitHub topic (`profile-showcase`).
+- `scripts/update-languages.mjs`: đọc GitHub Linguist qua GitHub CLI, phân trang đầy đủ, cộng byte và tạo card Telemetry full-width sáng/tối cùng JSON kiểm tra.
+- `scripts/update-activity.mjs`: đọc contribution calendar từng năm kể từ khi tạo tài khoản, tính streak, cấp bậc Builder (`LV. N`), tốc độ tăng trưởng năm (YoY), và render HUD sáng/tối desktop/mobile kèm sóng 90 ngày + cột tăng trưởng hàng năm. Không phụ thuộc dịch vụ bên thứ ba.
+- `.github/workflows/profile-languages.yml`: refresh mỗi ngày khoảng 09:17 giờ Việt Nam hoặc ngay khi push thay đổi `profile.config.json` / script.
 
-Không cần Vercel hay npm install cho profile; không cần PAT để đọc repo public. Badge liên hệ dùng Shields.io; nội dung chính và card ngôn ngữ không phụ thuộc stats service bên ngoài.
+## 1B. Cách tự cấu hình repo Open-Source mới để profile tự động render
+
+Có **2 cách** cực nhanh để bất kỳ repo public nào bạn vừa publish tự hiện lên mục **`02 // OPEN-SOURCE BUILDS`** với card full-width & animation AI riêng:
+
+1. **Cách 1 — Không cần sửa code (1 click trên GitHub):**
+   - Vào repo public bất kỳ của bạn trên GitHub (`cngvng`, `cngvng-tech`, `cngvng-research`, `cngvng-papers`) → bấm biểu tượng bánh răng ở mục **About** → thêm topic **`profile-showcase`**.
+   - GitHub Actions chạy hằng ngày (hoặc bấm **Actions → Run workflow**) sẽ tự phát hiện repo, lấy số sao/ngôn ngữ/mô tả thật, chọn animation AI phù hợp, tạo SVG sáng/tối/mobile và tự cập nhật `README.md`.
+2. **Cách 2 — Khai báo trực tiếp trong `profile.config.json`:**
+   - Thêm `"owner/repo-name"` vào mảng `featuredRepos.manual` trong `profile.config.json` (có thể thêm `overrides` để tùy biến `badge`, `tagline`, `accent`: `claude|arcane|violet|emerald`, `visual`: `agents|transformer|vision3d|neural`, và `chips`).
+   - Push `profile.config.json` lên `main` — GitHub Actions sẽ tự build card và cập nhật `README.md` ngay lập tức.
+
+Không cần Vercel, Shields.io hay npm install cho profile; không cần PAT để đọc repo public. Toàn bộ nút điều hướng, hero, pipeline, project cards và telemetry đều là SVG tự host (zero external dependency).
 
 ## 2. Chạy thủ công trên GitHub
 
@@ -27,6 +39,8 @@ Cài Node.js 22 và GitHub CLI:
 gh auth login
 git clone https://github.com/cngvng/cngvng.git
 cd cngvng
+node scripts/build-profile-svgs.mjs
+node scripts/update-projects.mjs
 node scripts/update-languages.mjs
 node scripts/update-activity.mjs
 ```
@@ -34,6 +48,8 @@ node scripts/update-activity.mjs
 Khi chỉ sửa màu/layout và muốn dùng lại dữ liệu có sẵn:
 
 ```bash
+node scripts/build-profile-svgs.mjs
+node scripts/update-projects.mjs --render-only
 node scripts/update-languages.mjs --render-only
 node scripts/update-activity.mjs --render-only
 ```

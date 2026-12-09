@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="548" viewBox="0 0 460 548" role="img" aria-labelledby="nexm-title nexm-desc">
+  <title id="nexm-title">01 · 3D Systems &amp; Research Nexus (Mobile)</title>
+  <desc id="nexm-desc">3D holographic AI core linking focus domains to verified research systems and open-source builds.</desc>
+  <defs>
+    <linearGradient id="nmbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="nmsphere" cx="0.38" cy="0.34" r="0.65">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0.02"/>
+    </radialGradient>
+    <pattern id="nmdots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#38BDF8" fill-opacity="0.06"/>
+    </pattern>
+    <clipPath id="nmclip"><rect x="1" y="1" width="458" height="546" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .grp1 { animation: g1 9s ease-in-out infinite; }
+    .grp2 { animation: g2 9s ease-in-out infinite; }
+    .grp3 { animation: g3 9s ease-in-out infinite; }
+    @keyframes g1 { 0%,100% { stroke-opacity: 0.16; } 6%,28% { stroke-opacity: 0.95; } 36% { stroke-opacity: 0.16; } }
+    @keyframes g2 { 0%,30%,100% { stroke-opacity: 0.16; } 39%,61% { stroke-opacity: 0.95; } 69% { stroke-opacity: 0.16; } }
+    @keyframes g3 { 0%,63%,100% { stroke-opacity: 0.16; } 72%,94% { stroke-opacity: 0.95; } 99% { stroke-opacity: 0.16; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#nmclip)">
+    <rect width="460" height="548" fill="url(#nmbg)"/>
+    <rect width="460" height="548" fill="url(#nmdots)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="458.5" height="546.5" rx="16" fill="none" stroke="#1E2D45" stroke-width="1.2"/>
+  <g fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.72" stroke-linecap="square">
+    <path d="M9 20V9H20"/>
+    <path d="M440 9H451V20"/>
+    <path d="M9 528V539H20"/>
+    <path d="M440 539H451V528"/>
+  </g>
+
+  <text x="24" y="32" fill="#38BDF8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.6" font-weight="700" letter-spacing="1.4">[ 01 // 3D SYSTEMS &amp; RESEARCH NEXUS ]</text>
+
+  <!-- Compact 3D Holographic Sphere on top -->
+  <g>
+    <ellipse cx="230" cy="128" rx="86" ry="26" fill="none" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1.1" stroke-dasharray="5 5" transform="rotate(-18 230 128)"/>
+    <ellipse cx="230" cy="128" rx="78" ry="22" fill="none" stroke="#818CF8" stroke-opacity="0.3" stroke-width="1" transform="rotate(20 230 128)"/>
+    <circle cx="230" cy="128" r="58" fill="url(#nmsphere)" stroke="#38BDF8" stroke-opacity="0.58" stroke-width="1.3"/>
+    <ellipse cx="230" cy="128" rx="58" ry="16" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1"/>
+    <ellipse cx="230" cy="102" rx="50" ry="10" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1"/>
+    <ellipse cx="230" cy="154" rx="50" ry="10" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1"/>
+    <ellipse cx="230" cy="128" rx="20" ry="58" fill="none" stroke="#818CF8" stroke-opacity="0.36" stroke-width="1">
+      <animate attributeName="rx" values="12;42;56;32;12" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle cx="230" cy="128" r="14" fill="#070B12" stroke="#00E5FF" stroke-width="1.3"/>
+    <text x="230" y="131.2" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8" font-weight="700">AI</text>
+    <circle r="3.2" fill="#00E5FF">
+      <animateMotion dur="5.2s" repeatCount="indefinite" path="M 150 154 A 86 26 -18 1 1 310 102 A 86 26 -18 1 1 150 154"/>
+    </circle>
+  </g>
+
+  <!-- Vertical bus line connecting 3D Core to the 3 domain groups -->
+  <line x1="230" y1="186" x2="230" y2="222" stroke="#38BDF8" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <circle cx="230" r="3.5" fill="#00E5FF">
+    <animate attributeName="cy" values="188;220" dur="1.9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.9s" repeatCount="indefinite"/>
+  </circle>
+
+  <g>
+    <rect x="24" y="222" width="412" height="84" rx="12" fill="#11192B" stroke="#1E2D45" stroke-width="1.2"/>
+    <rect x="24" y="222" width="412" height="84" rx="12" fill="none" stroke="#E07A5F" stroke-width="1.6" class="grp1"/>
+    <rect x="38" y="236" width="38" height="17" rx="4.5" fill="#E07A5F" fill-opacity="0.18"/>
+    <text x="57" y="247.8" text-anchor="middle" fill="#E07A5F" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">G-01</text>
+    <text x="86" y="249" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Agentic &amp; Multi-LLM</text>
+    <line x1="38" y1="264" x2="422" y2="264" stroke="#172338" stroke-width="1"/>
+    <text x="38" y="286" fill="#E07A5F" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600">↳ MoA-MDS (NCA Q1) · LLM-IDS (Cluster Q1)</text>
+  </g>
+  <g>
+    <rect x="24" y="324" width="412" height="84" rx="12" fill="#11192B" stroke="#1E2D45" stroke-width="1.2"/>
+    <rect x="24" y="324" width="412" height="84" rx="12" fill="none" stroke="#38BDF8" stroke-width="1.6" class="grp2"/>
+    <rect x="38" y="338" width="38" height="17" rx="4.5" fill="#38BDF8" fill-opacity="0.18"/>
+    <text x="57" y="349.8" text-anchor="middle" fill="#38BDF8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">G-02</text>
+    <text x="86" y="351" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Multimodal &amp; KG Reasoning</text>
+    <line x1="38" y1="366" x2="422" y2="366" stroke="#172338" stroke-width="1"/>
+    <text x="38" y="388" fill="#38BDF8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600">↳ HERMES-EHR (CITA &apos;26) · BERT-VBD (5★ NLP)</text>
+  </g>
+  <g>
+    <rect x="24" y="426" width="412" height="84" rx="12" fill="#11192B" stroke="#1E2D45" stroke-width="1.2"/>
+    <rect x="24" y="426" width="412" height="84" rx="12" fill="none" stroke="#818CF8" stroke-width="1.6" class="grp3"/>
+    <rect x="38" y="440" width="38" height="17" rx="4.5" fill="#818CF8" fill-opacity="0.18"/>
+    <text x="57" y="451.8" text-anchor="middle" fill="#818CF8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">G-03</text>
+    <text x="86" y="453" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">3D Medical &amp; Vision AI</text>
+    <line x1="38" y1="468" x2="422" y2="468" stroke="#172338" stroke-width="1"/>
+    <text x="38" y="490" fill="#818CF8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.2" font-weight="600">↳ MDEF-3D (IEEE ICDM &apos;26) · GateSPINE (CSoNet)</text>
+  </g>
+
+  <text x="230" y="532" text-anchor="middle" fill="#38BDF8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4" font-weight="700">TAP TO OPEN INTERACTIVE RESEARCH MAP ↗</text>
+</svg>

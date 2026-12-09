@@ -1,0 +1,272 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" role="img" aria-labelledby="nex-title nex-desc">
+  <title id="nex-title">01 · 3D Systems &amp; Research Nexus — Domains ↔ Holographic AI Core ↔ Shipped Outputs</title>
+  <desc id="nex-desc">Animated 3D holographic wireframe sphere linking focus domains (Agentic Multi-LLM, Multimodal KG, 3D Medical Vision) through the central AI architecture engine to verified peer-reviewed systems and open-source code.</desc>
+  <defs>
+    <linearGradient id="nbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="100%" stop-color="#F1F5FC"/>
+    </linearGradient>
+    <radialGradient id="sphereCore" cx="0.38" cy="0.34" r="0.65">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FCFBF8" stop-opacity="0.02"/>
+    </radialGradient>
+    <radialGradient id="sphereHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.14"/>
+      <stop offset="65%" stop-color="#4F46E5" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FCFBF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ndots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#0284C7" fill-opacity="0.065"/>
+    </pattern>
+    <filter id="nglow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="nclip"><rect x="1" y="1" width="958" height="374" rx="16"/></clipPath>
+  </defs>
+
+  <style>
+    .grp1 { animation: g1 9s ease-in-out infinite; }
+    .grp2 { animation: g2 9s ease-in-out infinite; }
+    .grp3 { animation: g3 9s ease-in-out infinite; }
+    .wire1 { animation: w1 9s ease-in-out infinite; }
+    .wire2 { animation: w2 9s ease-in-out infinite; }
+    .wire3 { animation: w3 9s ease-in-out infinite; }
+    .spinSlow { transform-origin: 480px 198px; animation: spin 26s linear infinite; }
+    .spinRev { transform-origin: 480px 198px; animation: spinRev 20s linear infinite; }
+    .coreBeat { transform-origin: 480px 198px; animation: beat 3s ease-in-out infinite; }
+    .dashRun { stroke-dasharray: 5 5; animation: dashRun 2.2s linear infinite; }
+
+    @keyframes g1 { 0%,100% { stroke-opacity: 0.16; } 6%,28% { stroke-opacity: 0.96; } 36% { stroke-opacity: 0.16; } }
+    @keyframes g2 { 0%,30%,100% { stroke-opacity: 0.16; } 39%,61% { stroke-opacity: 0.96; } 69% { stroke-opacity: 0.16; } }
+    @keyframes g3 { 0%,63%,100% { stroke-opacity: 0.16; } 72%,94% { stroke-opacity: 0.96; } 99% { stroke-opacity: 0.16; } }
+    @keyframes w1 { 0%,100% { stroke-opacity: 0.22; } 6%,28% { stroke-opacity: 0.95; } 36% { stroke-opacity: 0.22; } }
+    @keyframes w2 { 0%,30%,100% { stroke-opacity: 0.22; } 39%,61% { stroke-opacity: 0.95; } 69% { stroke-opacity: 0.22; } }
+    @keyframes w3 { 0%,63%,100% { stroke-opacity: 0.22; } 72%,94% { stroke-opacity: 0.95; } 99% { stroke-opacity: 0.22; } }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes beat { 0%,100% { transform: scale(1); opacity: 0.92; } 50% { transform: scale(1.08); opacity: 1; } }
+    @keyframes dashRun { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 20; } }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#nclip)">
+    <rect width="960" height="376" fill="url(#nbg)"/>
+    <rect width="960" height="376" fill="url(#ndots)"/>
+
+    <!-- Subtle 3D perspective holographic floor grid under the sphere -->
+    <g stroke="#0284C7" stroke-opacity="0.08" stroke-width="1">
+      <ellipse cx="480" cy="316" rx="146" ry="22" fill="none"/>
+      <ellipse cx="480" cy="316" rx="92" ry="13" fill="none" stroke-dasharray="4 4"/>
+      <ellipse cx="480" cy="316" rx="44" ry="6" fill="#0284C7" fill-opacity="0.12" stroke="none"/>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="958.5" height="374.5" rx="16" fill="none" stroke="#D4DFEE" stroke-width="1.2"/>
+  <g fill="none" stroke="#0284C7" stroke-width="1.5" stroke-opacity="0.72" stroke-linecap="square">
+    <path d="M9 21V9H21"/>
+    <path d="M939 9H951V21"/>
+    <path d="M9 355V367H21"/>
+    <path d="M939 367H951V355"/>
+  </g>
+
+  <!-- Top Integrated Section Bar -->
+  <g font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace">
+    <text x="28" y="33" fill="#0284C7" font-size="11.2" font-weight="700" letter-spacing="1.6">[ 01 // 3D SYSTEMS &amp; RESEARCH NEXUS ]</text>
+    <text x="932" y="33" text-anchor="end" fill="#64748B" font-size="10" font-weight="600" letter-spacing="0.8">DOMAINS ↔ 3D AI CORE ↔ VERIFIED SHIPMENTS</text>
+    <line x1="28" y1="46" x2="932" y2="46" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Column Micro-Labels -->
+    <text x="28" y="66" fill="#64748B" font-size="9.2" font-weight="700" letter-spacing="1.2">01 · FOCUS DOMAINS</text>
+    <text x="480" y="66" text-anchor="middle" fill="#0284C7" font-size="9.2" font-weight="700" letter-spacing="1.2">02 · 3D HOLOGRAPHIC CORE</text>
+    <text x="932" y="66" text-anchor="end" fill="#64748B" font-size="9.2" font-weight="700" letter-spacing="1.2">03 · SHIPPED SYSTEMS</text>
+  </g>
+
+  <!-- Subtle cross-domain synthesis mesh -->
+  <g fill="none" stroke="#D4DFEE" stroke-width="1" stroke-dasharray="3 4" stroke-opacity="0.65">
+    <path d="M272 112 C340 126, 364 176, 400 198"/>
+    <path d="M272 284 C340 270, 364 220, 400 198"/>
+    <path d="M560 198 C596 176, 620 126, 688 112"/>
+    <path d="M560 198 C596 220, 620 270, 688 284"/>
+  </g>
+
+  <!-- Primary Group-Linked 3D Curved Fiber Arcs -->
+  <g fill="none" stroke-width="2">
+    <path d="M272 112 C332 112, 356 156, 416 164" stroke="#C85A3B" class="wire1"/>
+    <path d="M544 164 C604 156, 628 112, 688 112" stroke="#C85A3B" class="wire1"/>
+    <path d="M272 198 C332 198, 356 198, 400 198" stroke="#0284C7" class="wire2"/>
+    <path d="M560 198 C604 198, 628 198, 688 198" stroke="#0284C7" class="wire2"/>
+    <path d="M272 284 C332 284, 356 240, 416 232" stroke="#4F46E5" class="wire3"/>
+    <path d="M544 232 C604 240, 628 284, 688 284" stroke="#4F46E5" class="wire3"/>
+  </g>
+
+  <!-- ================================================================== -->
+  <!-- CENTER: 3D WIREFRAME HOLOGRAPHIC GLOBE & SPATIAL AI ENGINE CORE    -->
+  <!-- ================================================================== -->
+  <g>
+    <!-- Ambient 3D Halo -->
+    <circle cx="480" cy="198" r="112" fill="url(#sphereHalo)"/>
+
+    <!-- Outer tilted 3D orbital gyro tracks -->
+    <g class="spinSlow">
+      <ellipse cx="480" cy="198" rx="108" ry="34" fill="none" stroke="#0284C7" stroke-opacity="0.34" stroke-width="1.15" stroke-dasharray="6 6" transform="rotate(-22 480 198)"/>
+    </g>
+    <g class="spinRev">
+      <ellipse cx="480" cy="198" rx="100" ry="28" fill="none" stroke="#4F46E5" stroke-opacity="0.3" stroke-width="1.1" transform="rotate(24 480 198)"/>
+    </g>
+
+    <!-- 3D Sphere Body -->
+    <circle cx="480" cy="198" r="80" fill="url(#sphereCore)" stroke="#0284C7" stroke-opacity="0.58" stroke-width="1.4"/>
+
+    <!-- 3D Latitude Parallels (Equatorial + Northern/Southern Rings) -->
+    <g fill="none" stroke="#0284C7" stroke-opacity="0.28" stroke-width="1">
+      <ellipse cx="480" cy="198" rx="80" ry="22"/>
+      <ellipse cx="480" cy="164" rx="72" ry="15"/>
+      <ellipse cx="480" cy="232" rx="72" ry="15"/>
+      <ellipse cx="480" cy="138" rx="52" ry="9"/>
+      <ellipse cx="480" cy="258" rx="52" ry="9"/>
+    </g>
+
+    <!-- 3D Longitude Meridians (Animated subtle phase shimmer simulating 3D rotation) -->
+    <g fill="none" stroke="#4F46E5" stroke-opacity="0.32" stroke-width="1.05">
+      <ellipse cx="480" cy="198" rx="20" ry="80">
+        <animate attributeName="rx" values="14;46;74;46;14" dur="11s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="480" cy="198" rx="52" ry="80">
+        <animate attributeName="rx" values="52;78;28;10;52" dur="11s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="480" cy="198" rx="74" ry="80" stroke-opacity="0.22"/>
+    </g>
+
+    <!-- 3D Spatial Great-Circle Signal Arcs across Sphere Surface -->
+    <path d="M418 166 Q480 130 542 166" fill="none" stroke="#C85A3B" stroke-width="1.4" stroke-opacity="0.7" class="dashRun"/>
+    <path d="M402 198 Q480 176 558 198" fill="none" stroke="#0EA5E9" stroke-width="1.6" stroke-opacity="0.8" class="dashRun"/>
+    <path d="M418 230 Q480 266 542 230" fill="none" stroke="#4F46E5" stroke-width="1.4" stroke-opacity="0.7" class="dashRun"/>
+
+    <!-- Spatial Node Beacons pinned onto the 3D Sphere surface -->
+    <circle cx="438" cy="162" r="3.6" fill="#C85A3B" filter="url(#nglow)"/>
+    <circle cx="526" cy="172" r="3.4" fill="#059669" filter="url(#nglow)"/>
+    <circle cx="448" cy="238" r="3.5" fill="#4F46E5" filter="url(#nglow)"/>
+    <circle cx="518" cy="234" r="3.6" fill="#0EA5E9" filter="url(#nglow)"/>
+
+    <!-- Central Holographic Nucleus -->
+    <g class="coreBeat">
+      <circle cx="480" cy="198" r="18" fill="#0B101B" fill-opacity="0.88" stroke="#0EA5E9" stroke-width="1.5"/>
+      <text x="480" y="201.5" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">AI</text>
+    </g>
+
+    <!-- 3D Orbiting Satellite Photons -->
+    <circle r="3.6" fill="#0EA5E9" filter="url(#nglow)">
+      <animateMotion dur="5.8s" repeatCount="indefinite" path="M 380 236 A 108 34 -22 1 1 580 160 A 108 34 -22 1 1 380 236"/>
+    </circle>
+    <circle r="3.2" fill="#C85A3B" filter="url(#nglow)">
+      <animateMotion dur="4.9s" begin="1.5s" repeatCount="indefinite" path="M 572 236 A 100 28 24 1 0 388 160 A 100 28 24 1 0 572 236"/>
+    </circle>
+  </g>
+
+  <!-- Synchronized Group-to-Group Travelling Photon Packets -->
+  <!-- Group 1: Agentic (Coral) -->
+  <circle r="4.2" fill="#C85A3B" filter="url(#nglow)">
+    <animateMotion dur="3s" begin="0s" repeatCount="indefinite" path="M272 112 C332 112, 356 156, 416 164"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="3s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="4.2" fill="#C85A3B" filter="url(#nglow)">
+    <animateMotion dur="3s" begin="1.1s" repeatCount="indefinite" path="M544 164 C604 156, 628 112, 688 112"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="3s" begin="1.1s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Group 2: Multimodal & KG (Cyan) -->
+  <circle r="4.2" fill="#0EA5E9" filter="url(#nglow)">
+    <animateMotion dur="3s" begin="3s" repeatCount="indefinite" path="M272 198 C332 198, 356 198, 400 198"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="3s" begin="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="4.2" fill="#0EA5E9" filter="url(#nglow)">
+    <animateMotion dur="3s" begin="4.1s" repeatCount="indefinite" path="M560 198 C604 198, 628 198, 688 198"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="3s" begin="4.1s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Group 3: 3D Medical Vision (Violet) -->
+  <circle r="4.2" fill="#4F46E5" filter="url(#nglow)">
+    <animateMotion dur="3s" begin="6s" repeatCount="indefinite" path="M272 284 C332 284, 356 240, 416 232"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="3s" begin="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="4.2" fill="#4F46E5" filter="url(#nglow)">
+    <animateMotion dur="3s" begin="7.1s" repeatCount="indefinite" path="M544 232 C604 240, 628 284, 688 284"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="3s" begin="7.1s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Left & Right Linked Cards -->
+  <g>
+    <rect x="28" y="78" width="244" height="68" rx="11" fill="#FFFFFF" stroke="#D4DFEE" stroke-width="1.2"/>
+    <rect x="28" y="78" width="244" height="68" rx="11" fill="none" stroke="#C85A3B" stroke-width="1.75" class="grp1"/>
+    <rect x="40" y="90" width="38" height="17" rx="4.5" fill="#C85A3B" fill-opacity="0.13"/>
+    <text x="59" y="101.8" text-anchor="middle" fill="#C85A3B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">D-01</text>
+    <text x="86" y="102.5" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Agentic &amp; Multi-LLM</text>
+    <text x="40" y="127" fill="#475569" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.2">Tool Use · MoA · Planning</text>
+    <circle cx="272" cy="112" r="3.8" fill="#FFFFFF" stroke="#C85A3B" stroke-width="1.8"/>
+  </g>
+  <g>
+    <rect x="28" y="164" width="244" height="68" rx="11" fill="#FFFFFF" stroke="#D4DFEE" stroke-width="1.2"/>
+    <rect x="28" y="164" width="244" height="68" rx="11" fill="none" stroke="#0284C7" stroke-width="1.75" class="grp2"/>
+    <rect x="40" y="176" width="38" height="17" rx="4.5" fill="#0284C7" fill-opacity="0.13"/>
+    <text x="59" y="187.8" text-anchor="middle" fill="#0284C7" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">D-02</text>
+    <text x="86" y="188.5" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Multimodal &amp; KG Core</text>
+    <text x="40" y="213" fill="#475569" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.2">Graph RAG · Temporal EHR</text>
+    <circle cx="272" cy="198" r="3.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+  </g>
+  <g>
+    <rect x="28" y="250" width="244" height="68" rx="11" fill="#FFFFFF" stroke="#D4DFEE" stroke-width="1.2"/>
+    <rect x="28" y="250" width="244" height="68" rx="11" fill="none" stroke="#4F46E5" stroke-width="1.75" class="grp3"/>
+    <rect x="40" y="262" width="38" height="17" rx="4.5" fill="#4F46E5" fill-opacity="0.13"/>
+    <text x="59" y="273.8" text-anchor="middle" fill="#4F46E5" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">D-03</text>
+    <text x="86" y="274.5" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">3D Medical &amp; Vision AI</text>
+    <text x="40" y="299" fill="#475569" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.2">Volumetric CT · Spine MRI</text>
+    <circle cx="272" cy="284" r="3.8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+  </g>
+  <g>
+    <rect x="688" y="78" width="244" height="68" rx="11" fill="#FFFFFF" stroke="#D4DFEE" stroke-width="1.2"/>
+    <rect x="688" y="78" width="244" height="68" rx="11" fill="none" stroke="#C85A3B" stroke-width="1.75" class="grp1"/>
+    <rect x="700" y="90" width="38" height="17" rx="4.5" fill="#C85A3B" fill-opacity="0.13"/>
+    <text x="719" y="101.8" text-anchor="middle" fill="#C85A3B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">S-01</text>
+    <text x="746" y="102.5" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">MoA-MDS · LLM-IDS</text>
+    <text x="700" y="127" fill="#475569" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.2">NCA Q1 · Cluster Comp. Q1</text>
+    <circle cx="688" cy="112" r="3.8" fill="#FFFFFF" stroke="#C85A3B" stroke-width="1.8"/>
+  </g>
+  <g>
+    <rect x="688" y="164" width="244" height="68" rx="11" fill="#FFFFFF" stroke="#D4DFEE" stroke-width="1.2"/>
+    <rect x="688" y="164" width="244" height="68" rx="11" fill="none" stroke="#0284C7" stroke-width="1.75" class="grp2"/>
+    <rect x="700" y="176" width="38" height="17" rx="4.5" fill="#0284C7" fill-opacity="0.13"/>
+    <text x="719" y="187.8" text-anchor="middle" fill="#0284C7" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">S-02</text>
+    <text x="746" y="188.5" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">HERMES · BERT-VBD</text>
+    <text x="700" y="213" fill="#475569" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.2">CITA &apos;26 · 5★ NLP Pipeline</text>
+    <circle cx="688" cy="198" r="3.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+  </g>
+  <g>
+    <rect x="688" y="250" width="244" height="68" rx="11" fill="#FFFFFF" stroke="#D4DFEE" stroke-width="1.2"/>
+    <rect x="688" y="250" width="244" height="68" rx="11" fill="none" stroke="#4F46E5" stroke-width="1.75" class="grp3"/>
+    <rect x="700" y="262" width="38" height="17" rx="4.5" fill="#4F46E5" fill-opacity="0.13"/>
+    <text x="719" y="273.8" text-anchor="middle" fill="#4F46E5" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">S-03</text>
+    <text x="746" y="274.5" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">MDEF-3D · GateSPINE</text>
+    <text x="700" y="299" fill="#475569" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.2">IEEE ICDM &apos;26 · CSoNet &apos;26</text>
+    <circle cx="688" cy="284" r="3.8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+  </g>
+
+  <!-- Bottom Interactive Portfolio Hint Bar -->
+  <line x1="28" y1="340" x2="932" y2="340" stroke="#E2E8F0" stroke-width="1"/>
+  <g font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.4">
+    <circle cx="34" cy="357" r="3" fill="#C85A3B"/>
+    <text x="44" y="360.5" fill="#64748B">AGENTIC</text>
+    <circle cx="110" cy="357" r="3" fill="#0284C7"/>
+    <text x="120" y="360.5" fill="#64748B">MULTIMODAL &amp; KG</text>
+    <circle cx="238" cy="357" r="3" fill="#4F46E5"/>
+    <text x="248" y="360.5" fill="#64748B">3D VISION</text>
+    <text x="932" y="360.5" text-anchor="end" fill="#0284C7" font-weight="700">CLICK TO EXPLORE INTERACTIVE RESEARCH MAP AT CNGVNG.GITHUB.IO ↗</text>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="76" viewBox="0 0 960 76" role="img" aria-label="Explore Full Research Portfolio and Publications at cngvng.github.io">
+  <defs>
+    <linearGradient id="ftbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="100%" stop-color="#F1F5FC"/>
+    </linearGradient>
+    <linearGradient id="ftbeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C85A3B" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#0EA5E9" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ftclip"><rect x="1" y="1" width="958" height="74" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .ftsweep { animation: ftsweep 5.6s ease-in-out infinite; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes ftsweep { 0% { transform: translateX(-240px); } 100% { transform: translateX(1200px); } }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#ftclip)">
+    <rect width="960" height="76" fill="url(#ftbg)"/>
+    <rect x="0" y="0" width="220" height="2" fill="url(#ftbeam)" class="ftsweep"/>
+  </g>
+  <rect x="0.75" y="0.75" width="958.5" height="74.5" rx="14" fill="none" stroke="#D4DFEE" stroke-width="1.2"/>
+  <g fill="none" stroke="#C85A3B" stroke-width="1.5" stroke-opacity="0.72" stroke-linecap="square">
+    <path d="M8 17V8H17"/>
+    <path d="M943 8H952V17"/>
+    <path d="M8 59V68H17"/>
+    <path d="M943 68H952V59"/>
+  </g>
+
+  
+  <circle cx="34" cy="38" r="4" fill="#059669" class="pulse"/>
+  <text x="50" y="34" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Explore Full Research Portfolio, Papers &amp; Interactive 3D Demos</text>
+  <text x="50" y="54" fill="#475569" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.6">Agentic Multi-Source Reasoning · 3D CT/MRI Visualizers · Interactive Research Map &amp; 3D Visitor Globe</text>
+
+  <rect x="708" y="21" width="224" height="34" rx="9" fill="#EEF4FC" stroke="#0284C7" stroke-opacity="0.65" stroke-width="1.2"/>
+  <text x="820" y="42" text-anchor="middle" fill="#0284C7" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8">❯ CNGVNG.GITHUB.IO ↗</text>
+  
+</svg>

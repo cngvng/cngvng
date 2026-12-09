@@ -1,12 +1,178 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="450" height="380" viewBox="0 0 450 380" role="img" aria-labelledby="title desc"><title id="title">Research and engineering activity</title><desc id="desc">GitHub contribution streaks and the last 90 days of calendar contributions. UTC. Includes all activity GitHub exposes on the profile, not only commits.</desc>
-<rect x=".5" y=".5" width="449" height="379" rx="14" fill="#0f172a" stroke="#334155"/>
-<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-<text x="28" y="30" fill="#94a3b8" font-size="11" letter-spacing="1.2">RESEARCH &amp; ENGINEERING / ACTIVITY</text>
-<text x="28" y="78" fill="#e2e8f0" font-size="29" font-weight="700">9,659</text><text x="28" y="100" fill="#94a3b8" font-size="12">Total contributions</text><text x="238" y="78" fill="#2563eb" font-size="29" font-weight="700">139</text><text x="238" y="100" fill="#94a3b8" font-size="12">Current streak · days</text><text x="28" y="148" fill="#e2e8f0" font-size="29" font-weight="700">139</text><text x="28" y="170" fill="#94a3b8" font-size="12">Longest streak · days</text><text x="238" y="148" fill="#e2e8f0" font-size="29" font-weight="700">7,828</text><text x="238" y="170" fill="#94a3b8" font-size="12">2026 contributions</text>
-<text x="28" y="226" fill="#94a3b8" font-size="11">Last 90 days · contributions per day · peak 448</text>
-<path d="M28 313H422" stroke="#334155"/>
-<polygon points="28,313 28,308.3125 32.42696629213483,307.64285714285717 36.853932584269664,310.32142857142856 41.28089887640449,310.4888392857143 45.70786516853933,307.64285714285717 50.13483146067416,307.81026785714283 54.561797752808985,302.2857142857143 58.98876404494382,304.46205357142856 63.41573033707865,304.46205357142856 67.84269662921349,311.32589285714283 72.26966292134831,306.80580357142856 76.69662921348313,307.97767857142856 81.12359550561797,308.64732142857144 85.5505617977528,310.65625 89.97752808988764,307.81026785714283 94.40449438202246,312.16294642857144 98.8314606741573,307.47544642857144 103.25842696629213,276.0022321428571 107.68539325842697,285.71205357142856 112.11235955056179,297.43080357142856 116.53932584269663,310.4888392857143 120.96629213483146,304.6294642857143 125.39325842696628,303.12276785714283 129.82022471910113,307.47544642857144 134.24719101123594,299.60714285714283 138.6741573033708,298.43526785714283 143.1011235955056,292.9107142857143 147.52808988764048,308.98214285714283 151.95505617977528,303.4575892857143 156.38202247191012,302.95535714285717 160.80898876404493,307.140625 165.2359550561798,308.3125 169.6629213483146,301.1138392857143 174.08988764044943,301.4486607142857 178.51685393258427,301.61607142857144 182.9438202247191,296.7611607142857 187.37078651685394,300.44419642857144 191.79775280898878,302.2857142857143 196.22471910112358,297.43080357142856 200.65168539325845,306.80580357142856 205.07865168539325,305.13169642857144 209.5056179775281,308.81473214285717 213.93258426966293,301.4486607142857 218.35955056179776,302.2857142857143 222.78651685393257,305.96875 227.21348314606743,309.81919642857144 231.64044943820227,306.80580357142856 236.06741573033707,307.97767857142856 240.4943820224719,312.33035714285717 244.92134831460675,305.13169642857144 249.34831460674158,309.98660714285717 253.7752808988764,309.484375 258.2022471910112,307.140625 262.62921348314603,306.47098214285717 267.05617977528095,310.15401785714283 271.4831460674157,310.4888392857143 275.91011235955057,297.5982142857143 280.3370786516854,304.796875 284.76404494382024,307.81026785714283 289.19101123595505,305.8013392857143 293.61797752808985,307.64285714285717 298.0449438202247,308.64732142857144 302.4719101123596,311.6607142857143 306.8988764044944,303.12276785714283 311.3258426966292,291.23660714285717 315.75280898876406,306.80580357142856 320.17977528089887,299.43973214285717 324.6067415730337,308.3125 329.03370786516854,304.46205357142856 333.4606741573034,304.6294642857143 337.8876404494382,298.9375 342.314606741573,309.98660714285717 346.7415730337079,307.81026785714283 351.1685393258427,297.26339285714283 355.59550561797755,304.29464285714283 360.02247191011236,281.5267857142857 364.44943820224717,238 368.87640449438203,282.02901785714283 373.3033707865169,294.91964285714283 377.73033707865164,297.09598214285717 382.1573033707865,291.7388392857143 386.5842696629214,307.140625 391.0112359550562,308.3125 395.438202247191,309.14955357142856 399.86516853932585,304.46205357142856 404.29213483146066,305.8013392857143 408.7191011235955,308.3125 413.14606741573033,300.44419642857144 417.57303370786514,300.109375 422,306.30357142857144 422,313" fill="#60a5fa" opacity=".12"/>
-<polyline points="28,308.3125 32.42696629213483,307.64285714285717 36.853932584269664,310.32142857142856 41.28089887640449,310.4888392857143 45.70786516853933,307.64285714285717 50.13483146067416,307.81026785714283 54.561797752808985,302.2857142857143 58.98876404494382,304.46205357142856 63.41573033707865,304.46205357142856 67.84269662921349,311.32589285714283 72.26966292134831,306.80580357142856 76.69662921348313,307.97767857142856 81.12359550561797,308.64732142857144 85.5505617977528,310.65625 89.97752808988764,307.81026785714283 94.40449438202246,312.16294642857144 98.8314606741573,307.47544642857144 103.25842696629213,276.0022321428571 107.68539325842697,285.71205357142856 112.11235955056179,297.43080357142856 116.53932584269663,310.4888392857143 120.96629213483146,304.6294642857143 125.39325842696628,303.12276785714283 129.82022471910113,307.47544642857144 134.24719101123594,299.60714285714283 138.6741573033708,298.43526785714283 143.1011235955056,292.9107142857143 147.52808988764048,308.98214285714283 151.95505617977528,303.4575892857143 156.38202247191012,302.95535714285717 160.80898876404493,307.140625 165.2359550561798,308.3125 169.6629213483146,301.1138392857143 174.08988764044943,301.4486607142857 178.51685393258427,301.61607142857144 182.9438202247191,296.7611607142857 187.37078651685394,300.44419642857144 191.79775280898878,302.2857142857143 196.22471910112358,297.43080357142856 200.65168539325845,306.80580357142856 205.07865168539325,305.13169642857144 209.5056179775281,308.81473214285717 213.93258426966293,301.4486607142857 218.35955056179776,302.2857142857143 222.78651685393257,305.96875 227.21348314606743,309.81919642857144 231.64044943820227,306.80580357142856 236.06741573033707,307.97767857142856 240.4943820224719,312.33035714285717 244.92134831460675,305.13169642857144 249.34831460674158,309.98660714285717 253.7752808988764,309.484375 258.2022471910112,307.140625 262.62921348314603,306.47098214285717 267.05617977528095,310.15401785714283 271.4831460674157,310.4888392857143 275.91011235955057,297.5982142857143 280.3370786516854,304.796875 284.76404494382024,307.81026785714283 289.19101123595505,305.8013392857143 293.61797752808985,307.64285714285717 298.0449438202247,308.64732142857144 302.4719101123596,311.6607142857143 306.8988764044944,303.12276785714283 311.3258426966292,291.23660714285717 315.75280898876406,306.80580357142856 320.17977528089887,299.43973214285717 324.6067415730337,308.3125 329.03370786516854,304.46205357142856 333.4606741573034,304.6294642857143 337.8876404494382,298.9375 342.314606741573,309.98660714285717 346.7415730337079,307.81026785714283 351.1685393258427,297.26339285714283 355.59550561797755,304.29464285714283 360.02247191011236,281.5267857142857 364.44943820224717,238 368.87640449438203,282.02901785714283 373.3033707865169,294.91964285714283 377.73033707865164,297.09598214285717 382.1573033707865,291.7388392857143 386.5842696629214,307.140625 391.0112359550562,308.3125 395.438202247191,309.14955357142856 399.86516853932585,304.46205357142856 404.29213483146066,305.8013392857143 408.7191011235955,308.3125 413.14606741573033,300.44419642857144 417.57303370786514,300.109375 422,306.30357142857144" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round"/>
-<text x="28" y="332" fill="#94a3b8" font-size="10">2026-09-11</text><text x="422" y="332" text-anchor="end" fill="#94a3b8" font-size="10">2026-12-09</text>
-<text x="28" y="368" fill="#94a3b8" font-size="10">GitHub calendar · contributions ≠ commits · UTC</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="524" viewBox="0 0 460 524" role="img" aria-labelledby="act-title act-desc">
+  <title id="act-title">Builder System Telemetry &amp; GitHub Activity</title>
+  <desc id="act-desc">Live GitHub contribution telemetry: 9665 total contributions, 139-day active streak, 7834 contributions in 2026, 90-day daily curve, and annual velocity.</desc>
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="xpGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E07A5F"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="barHot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E07A5F"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="radarGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="adots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38BDF8" fill-opacity="0.06"/>
+    </pattern>
+    <clipPath id="aclip"><rect x="1" y="1" width="458" height="522" rx="16"/></clipPath>
+    <clipPath id="plotClip"><rect x="40" y="300" width="380" height="60"/></clipPath>
+    <clipPath id="xpClip"><rect x="26" y="58" width="394.3" height="7" rx="3.5"/></clipPath>
+  </defs>
+
+  <style>
+    .pulse { animation: pulse 2s ease-in-out infinite; }
+    .radar { animation: radar 5.4s ease-in-out infinite; }
+    .shimmer { animation: shimmer 3.6s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.28; } }
+    @keyframes radar { 0% { transform: translateX(-40px); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateX(400px); opacity: 0; } }
+    @keyframes shimmer { 0% { transform: translateX(-140px); } 100% { transform: translateX(548px); } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#aclip)">
+    <rect width="460" height="524" fill="url(#abg)"/>
+    <rect width="460" height="524" fill="url(#adots)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="458.5" height="522.5" rx="16" fill="none" stroke="#1E2D45" stroke-width="1.2"/>
+  <g fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.72" stroke-linecap="square">
+    <path d="M9 21V9H21"/>
+    <path d="M439 9H451V21"/>
+    <path d="M9 503V515H21"/>
+    <path d="M439 515H451V503"/>
+  </g>
+
+  <!-- Top System Header -->
+  <g font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace">
+    <text x="26" y="31" fill="#38BDF8" font-size="9.8" font-weight="700" letter-spacing="1.1">[ 03 // SYSTEM STATUS ]</text>
+    <rect x="250" y="15" width="184" height="22" rx="6" fill="#152036" stroke="#253756"/>
+    <circle cx="262" cy="26" r="3" fill="#E07A5F"/>
+    <text x="271" y="30" fill="#F1F5F9" font-size="8.6" font-weight="700" letter-spacing="0.5">LV.96 · S-RANK ARCHITECT</text>
+
+    <!-- XP Progress Bar -->
+    <text x="26" y="51" fill="#64748B" font-size="9.3" letter-spacing="0.7">XP PROGRESS → 10,000 MILESTONE</text>
+    <text x="434" y="51" text-anchor="end" fill="#38BDF8" font-size="9.3" font-weight="700">9,665 / 10,000 (96.7%)</text>
+    <rect x="26" y="58" width="408" height="7" rx="3.5" fill="#172338"/>
+    <rect x="26" y="58" width="394.3" height="7" rx="3.5" fill="url(#xpGrad)"/>
+    <g clip-path="url(#xpClip)">
+      <rect x="26" y="58" width="110" height="7" fill="#FFFFFF" fill-opacity="0.35" class="shimmer"/>
+    </g>
+  </g>
+
+  <!-- 4 Telemetry Metric Tiles -->
+  <g>
+      <rect x="26" y="86" width="196" height="74" rx="10" fill="#11192B" stroke="#1E2D45" stroke-width="1"/>
+      <rect x="38" y="87" width="46" height="2" rx="1" fill="#F1F5F9" fill-opacity="0.7"/>
+      
+      <text x="40" y="119" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6">9,665</text>
+      <text x="40" y="136" fill="#94A3B8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.7">LIFETIME CONTRIBUTIONS</text>
+      <text x="40" y="150" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8" font-weight="600">LV. 96 · NEXT 10K</text>
+    </g>
+  <g>
+      <rect x="238" y="86" width="196" height="74" rx="10" fill="#11192B" stroke="#1E2D45" stroke-width="1"/>
+      <rect x="250" y="87" width="46" height="2" rx="1" fill="#38BDF8" fill-opacity="0.7"/>
+      <circle cx="418" cy="102" r="3.5" fill="#34D399" class="pulse"/>
+      <text x="252" y="119" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6">139d</text>
+      <text x="252" y="136" fill="#94A3B8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.7">ACTIVE DAILY STREAK</text>
+      <text x="252" y="150" fill="#34D399" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8" font-weight="600">● NEW ALL-TIME RECORD</text>
+    </g>
+  <g>
+      <rect x="26" y="172" width="196" height="74" rx="10" fill="#11192B" stroke="#1E2D45" stroke-width="1"/>
+      <rect x="38" y="173" width="46" height="2" rx="1" fill="#E07A5F" fill-opacity="0.7"/>
+      
+      <text x="40" y="205" fill="#E07A5F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6">7,834</text>
+      <text x="40" y="222" fill="#94A3B8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.7">2026 OUTPUT</text>
+      <text x="40" y="236" fill="#34D399" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8" font-weight="600">▲ 10.4× vs 2025</text>
+    </g>
+  <g>
+      <rect x="238" y="172" width="196" height="74" rx="10" fill="#11192B" stroke="#1E2D45" stroke-width="1"/>
+      <rect x="250" y="173" width="46" height="2" rx="1" fill="#818CF8" fill-opacity="0.7"/>
+      
+      <text x="252" y="205" fill="#818CF8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6">448</text>
+      <text x="252" y="222" fill="#94A3B8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.7">90D PEAK BURST / DAY</text>
+      <text x="252" y="236" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8" font-weight="600">LONGEST STREAK 139d</text>
+    </g>
+
+  <!-- 90-Day Velocity Waveform -->
+  <g>
+    <rect x="26" y="270" width="408" height="110" rx="10" fill="#11192B" stroke="#1E2D45" stroke-width="1"/>
+    <text x="40" y="289" fill="#94A3B8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8">90-DAY VELOCITY STREAM · CONTRIBUTIONS / DAY</text>
+    <text x="420" y="289" text-anchor="end" fill="#38BDF8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.2">PEAK 448</text>
+    <line x1="40" y1="304" x2="420" y2="304" stroke="#172338" stroke-dasharray="3 4"/>
+    <line x1="40" y1="331" x2="420" y2="331" stroke="#172338" stroke-dasharray="3 4"/>
+    <line x1="40" y1="358" x2="420" y2="358" stroke="#1E2D45"/>
+
+    <g clip-path="url(#plotClip)">
+      <polygon points="40,358 40.0,354.6 44.3,354.1 48.5,356.1 52.8,356.2 57.1,354.1 61.3,354.3 65.6,350.3 69.9,351.9 74.2,351.9 78.4,356.8 82.7,353.5 87.0,354.4 91.2,354.9 95.5,356.3 99.8,354.3 104.0,357.4 108.3,354.0 112.6,331.4 116.9,338.4 121.1,346.8 125.4,356.2 129.7,352.0 133.9,350.9 138.2,354.0 142.5,348.4 146.7,347.5 151.0,343.5 155.3,355.1 159.6,351.1 163.8,350.8 168.1,353.8 172.4,354.6 176.6,349.4 180.9,349.7 185.2,349.8 189.4,346.3 193.7,349.0 198.0,350.3 202.2,346.8 206.5,353.5 210.8,352.3 215.1,355.0 219.3,349.7 223.6,350.3 227.9,352.9 232.1,355.7 236.4,353.5 240.7,354.4 244.9,357.5 249.2,352.3 253.5,355.8 257.8,355.5 262.0,353.8 266.3,353.3 270.6,356.0 274.8,356.2 279.1,346.9 283.4,352.1 287.6,354.3 291.9,352.8 296.2,354.1 300.4,354.9 304.7,357.0 309.0,350.9 313.3,342.3 317.5,353.5 321.8,348.2 326.1,354.6 330.3,351.9 334.6,352.0 338.9,347.9 343.1,355.8 347.4,354.3 351.7,346.7 356.0,351.7 360.2,335.3 364.5,304.0 368.8,335.7 373.0,345.0 377.3,346.5 381.6,342.7 385.8,353.8 390.1,354.6 394.4,355.2 398.7,351.9 402.9,352.8 407.2,354.6 411.5,349.0 415.7,348.7 420.0,352.5 420,358" fill="url(#areaGrad)"/>
+      <polyline points="40.0,354.6 44.3,354.1 48.5,356.1 52.8,356.2 57.1,354.1 61.3,354.3 65.6,350.3 69.9,351.9 74.2,351.9 78.4,356.8 82.7,353.5 87.0,354.4 91.2,354.9 95.5,356.3 99.8,354.3 104.0,357.4 108.3,354.0 112.6,331.4 116.9,338.4 121.1,346.8 125.4,356.2 129.7,352.0 133.9,350.9 138.2,354.0 142.5,348.4 146.7,347.5 151.0,343.5 155.3,355.1 159.6,351.1 163.8,350.8 168.1,353.8 172.4,354.6 176.6,349.4 180.9,349.7 185.2,349.8 189.4,346.3 193.7,349.0 198.0,350.3 202.2,346.8 206.5,353.5 210.8,352.3 215.1,355.0 219.3,349.7 223.6,350.3 227.9,352.9 232.1,355.7 236.4,353.5 240.7,354.4 244.9,357.5 249.2,352.3 253.5,355.8 257.8,355.5 262.0,353.8 266.3,353.3 270.6,356.0 274.8,356.2 279.1,346.9 283.4,352.1 287.6,354.3 291.9,352.8 296.2,354.1 300.4,354.9 304.7,357.0 309.0,350.9 313.3,342.3 317.5,353.5 321.8,348.2 326.1,354.6 330.3,351.9 334.6,352.0 338.9,347.9 343.1,355.8 347.4,354.3 351.7,346.7 356.0,351.7 360.2,335.3 364.5,304.0 368.8,335.7 373.0,345.0 377.3,346.5 381.6,342.7 385.8,353.8 390.1,354.6 394.4,355.2 398.7,351.9 402.9,352.8 407.2,354.6 411.5,349.0 415.7,348.7 420.0,352.5" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="40" y="302" width="36" height="58" fill="url(#radarGrad)" class="radar"/>
+    </g>
+
+    <!-- Peak day marker -->
+    <circle cx="364.5" cy="304.0" r="3.4" fill="#E07A5F"/>
+    <circle cx="364.5" cy="304.0" r="6.5" fill="#E07A5F" fill-opacity="0.22"/>
+
+    <!-- Live endpoint beacon -->
+    <circle cx="420.0" cy="352.5" r="6" fill="#00E5FF" fill-opacity="0.24" class="pulse"/>
+    <circle cx="420.0" cy="352.5" r="3" fill="#00E5FF"/>
+
+    <text x="40" y="372" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8">2026-09-11</text>
+    <text x="420" y="372" text-anchor="end" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8">2026-12-09 UTC</text>
+  </g>
+
+  <!-- Annual Velocity Curve (Reawakening Trajectory) -->
+  <g>
+    <rect x="26" y="390" width="408" height="104" rx="10" fill="#11192B" stroke="#1E2D45" stroke-width="1"/>
+    <text x="40" y="409" fill="#94A3B8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8">ANNUAL TRAJECTORY</text>
+    <text x="420" y="409" text-anchor="end" fill="#E07A5F" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9" font-weight="700">▲ 10.4× vs 2025</text>
+    <line x1="40" y1="472" x2="420" y2="472" stroke="#1E2D45"/>
+    <g>
+      <rect x="59.7" y="468.0" width="24.0" height="4.0" rx="3" fill="#38BDF8" fill-opacity="0.52"/>
+      <text x="71.7" y="463.0" text-anchor="middle" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.5" font-weight="500">1</text>
+      <text x="71.7" y="485" text-anchor="middle" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8" font-weight="500">21</text>
+    </g>
+    <g>
+      <rect x="123.0" y="468.0" width="24.0" height="4.0" rx="3" fill="#38BDF8" fill-opacity="0.52"/>
+      <text x="135.0" y="463.0" text-anchor="middle" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.5" font-weight="500">173</text>
+      <text x="135.0" y="485" text-anchor="middle" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8" font-weight="500">22</text>
+    </g>
+    <g>
+      <rect x="186.3" y="468.0" width="24.0" height="4.0" rx="3" fill="#38BDF8" fill-opacity="0.52"/>
+      <text x="198.3" y="463.0" text-anchor="middle" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.5" font-weight="500">148</text>
+      <text x="198.3" y="485" text-anchor="middle" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8" font-weight="500">23</text>
+    </g>
+    <g>
+      <rect x="249.7" y="463.2" width="24.0" height="8.8" rx="3" fill="#38BDF8" fill-opacity="0.52"/>
+      <text x="261.7" y="458.2" text-anchor="middle" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.5" font-weight="500">755</text>
+      <text x="261.7" y="485" text-anchor="middle" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8" font-weight="500">24</text>
+    </g>
+    <g>
+      <rect x="313.0" y="463.3" width="24.0" height="8.7" rx="3" fill="#38BDF8" fill-opacity="0.52"/>
+      <text x="325.0" y="458.3" text-anchor="middle" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.5" font-weight="500">754</text>
+      <text x="325.0" y="485" text-anchor="middle" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8" font-weight="500">25</text>
+    </g>
+    <g>
+      <rect x="376.3" y="438.0" width="24.0" height="34.0" rx="3" fill="url(#barHot)" fill-opacity="1"/>
+      <text x="388.3" y="433.0" text-anchor="middle" fill="#E07A5F" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.5" font-weight="700">7.8k</text>
+      <text x="388.3" y="485" text-anchor="middle" fill="#F1F5F9" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8" font-weight="700">26</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="26" y="511" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.2">GitHub Calendar API (UTC) · commits, PRs, issues, reviews &amp; restricted</text>
+  
+</svg>

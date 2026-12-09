@@ -1,8 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="450" height="216" viewBox="0 0 450 216" role="img" aria-labelledby="title desc">
-<title id="title">Languages across my projects</title><desc id="desc">Public source-code languages across cngvng's personal repositories and own project organizations: cngvng-research, cngvng-papers, cngvng-tech.</desc>
-<rect x=".5" y=".5" width="449" height="215" rx="16" fill="#0f172a" stroke="#334155"/>
-<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-<g transform="translate(0,-48)"><text x="32" y="84" fill="#e2e8f0" font-size="19" font-weight="650">Languages across my projects</text><text x="32" y="110" fill="#94a3b8" font-size="12">8 repositories · public source code</text><rect x="32" y="131" width="372.2896499157964" height="8" fill="#60a5fa"/><rect x="404.2896499157964" y="131" width="7.336558418037585" height="8" fill="#2dd4bf"/><rect x="411.62620833383403" y="131" width="0.373791666165966" height="8" fill="#f59e0b"/><circle cx="36" cy="164" r="4" fill="#60a5fa"/><text x="48" y="168" fill="#e2e8f0" font-size="12">Python</text><text x="213" y="168" text-anchor="end" fill="#94a3b8" font-size="12">98.0%</text><circle cx="236" cy="164" r="4" fill="#2dd4bf"/><text x="248" y="168" fill="#e2e8f0" font-size="12">Shell</text><text x="413" y="168" text-anchor="end" fill="#94a3b8" font-size="12">1.9%</text><circle cx="36" cy="197" r="4" fill="#f59e0b"/><text x="48" y="201" fill="#e2e8f0" font-size="12">Jupyter Notebook</text><text x="213" y="201" text-anchor="end" fill="#94a3b8" font-size="12">&lt;0.1%</text></g>
-<text x="32" y="200" fill="#94a3b8" font-size="10">Source bytes · non-forks · websites excluded</text>
-<text x="418" y="200" text-anchor="end" fill="#94a3b8" font-size="10">2026-12-09 UTC</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="178" viewBox="0 0 960 178" role="img" aria-labelledby="lang-title lang-desc">
+  <title id="lang-title">Language Telemetry Across Public Projects</title>
+  <desc id="lang-desc">Public source-code languages across cngvng personal repositories and own project organizations: cngvng-research, cngvng-papers, cngvng-tech.</desc>
+  <defs>
+    <linearGradient id="lbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <clipPath id="barClip"><rect x="28" y="76" width="904" height="9" rx="4.5"/></clipPath>
+  </defs>
+  <style>
+    .lshimmer { animation: lshim 4s ease-in-out infinite; }
+    @keyframes lshim { 0% { transform: translateX(-100px); } 100% { transform: translateX(1004px); } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="958.5" height="176.5" rx="14" fill="url(#lbg)" stroke="#1E2D45" stroke-width="1.2"/>
+  <g fill="none" stroke="#38BDF8" stroke-width="1.4" stroke-opacity="0.7" stroke-linecap="square">
+    <path d="M8 17V8H17"/>
+    <path d="M943 8H952V17"/>
+    <path d="M8 161V170H17"/>
+    <path d="M943 170H952V161"/>
+  </g>
+
+  <text x="28" y="30" fill="#38BDF8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">[ TELEMETRY // SOURCE CODE ]</text>
+  <text x="932" y="30" text-anchor="end" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.8">8 PUBLIC REPOS · 1.17 MB</text>
+
+  <text x="28" y="58" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Languages Across Shipped Code</text>
+
+  <rect x="28" y="76" width="904" height="9" rx="4.5" fill="#172338"/>
+  <g clip-path="url(#barClip)">
+    <rect x="28.0" y="76" width="885.7" height="9" fill="#38BDF8"/><rect x="913.7" y="76" width="17.5" height="9" fill="#34D399"/><rect x="931.1" y="76" width="4.0" height="9" fill="#E07A5F"/>
+    <rect x="28" y="76" width="90" height="9" fill="#FFFFFF" fill-opacity="0.28" class="lshimmer"/>
+  </g>
+
+  <g>
+      <circle cx="33" cy="108" r="4" fill="#38BDF8"/>
+      <text x="44" y="112" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Python</text>
+      <text x="314.6666666666667" y="112" text-anchor="end" fill="#94A3B8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11">98.0% · 1.14 MB</text>
+    </g>
+  <g>
+      <circle cx="341.6666666666667" cy="108" r="4" fill="#34D399"/>
+      <text x="352.6666666666667" y="112" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Shell</text>
+      <text x="623.3333333333334" y="112" text-anchor="end" fill="#94A3B8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11">1.9% · 22.5 KB</text>
+    </g>
+  <g>
+      <circle cx="650.3333333333334" cy="108" r="4" fill="#E07A5F"/>
+      <text x="661.3333333333334" y="112" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Jupyter Notebook</text>
+      <text x="932" y="112" text-anchor="end" fill="#94A3B8" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="11">&lt;0.1% · 1.1 KB</text>
+    </g>
+
+  <text x="28" y="163" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9">Linguist default-branch bytes · non-forks · websites excluded</text>
+  <text x="932" y="163" text-anchor="end" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9">2026-12-09 UTC</text>
+</svg>
