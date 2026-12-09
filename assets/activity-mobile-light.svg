@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="524" viewBox="0 0 460 524" role="img" aria-labelledby="act-title act-desc">
   <title id="act-title">Builder System Telemetry &amp; GitHub Activity</title>
-  <desc id="act-desc">Live GitHub contribution telemetry: 9665 total contributions, 139-day active streak, 7834 contributions in 2026, 90-day daily curve, and annual velocity.</desc>
+  <desc id="act-desc">Live GitHub contribution telemetry: 9666 total contributions, 139-day active streak, 7835 contributions in 2026, 90-day daily curve, and annual velocity.</desc>
   <defs>
     <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FCFBF8"/>
@@ -29,7 +29,7 @@
     </pattern>
     <clipPath id="aclip"><rect x="1" y="1" width="458" height="522" rx="16"/></clipPath>
     <clipPath id="plotClip"><rect x="40" y="300" width="380" height="60"/></clipPath>
-    <clipPath id="xpClip"><rect x="26" y="58" width="394.3" height="7" rx="3.5"/></clipPath>
+    <clipPath id="xpClip"><rect x="26" y="58" width="394.4" height="7" rx="3.5"/></clipPath>
   </defs>
 
   <style>
@@ -65,9 +65,9 @@
 
     <!-- XP Progress Bar -->
     <text x="26" y="51" fill="#64748B" font-size="9.3" letter-spacing="0.7">XP PROGRESS → 10,000 MILESTONE</text>
-    <text x="434" y="51" text-anchor="end" fill="#0284C7" font-size="9.3" font-weight="700">9,665 / 10,000 (96.7%)</text>
+    <text x="434" y="51" text-anchor="end" fill="#0284C7" font-size="9.3" font-weight="700">9,666 / 10,000 (96.7%)</text>
     <rect x="26" y="58" width="408" height="7" rx="3.5" fill="#E2E8F0"/>
-    <rect x="26" y="58" width="394.3" height="7" rx="3.5" fill="url(#xpGrad)"/>
+    <rect x="26" y="58" width="394.4" height="7" rx="3.5" fill="url(#xpGrad)"/>
     <g clip-path="url(#xpClip)">
       <rect x="26" y="58" width="110" height="7" fill="#FFFFFF" fill-opacity="0.35" class="shimmer"/>
     </g>
@@ -78,7 +78,7 @@
       <rect x="26" y="86" width="196" height="74" rx="10" fill="#FFFFFF" stroke="#D4DFEE" stroke-width="1"/>
       <rect x="38" y="87" width="46" height="2" rx="1" fill="#0F172A" fill-opacity="0.7"/>
       
-      <text x="40" y="119" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6">9,665</text>
+      <text x="40" y="119" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6">9,666</text>
       <text x="40" y="136" fill="#475569" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.7">LIFETIME CONTRIBUTIONS</text>
       <text x="40" y="150" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8" font-weight="600">LV. 96 · NEXT 10K</text>
     </g>
@@ -94,7 +94,7 @@
       <rect x="26" y="172" width="196" height="74" rx="10" fill="#FFFFFF" stroke="#D4DFEE" stroke-width="1"/>
       <rect x="38" y="173" width="46" height="2" rx="1" fill="#C85A3B" fill-opacity="0.7"/>
       
-      <text x="40" y="205" fill="#C85A3B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6">7,834</text>
+      <text x="40" y="205" fill="#C85A3B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6">7,835</text>
       <text x="40" y="222" fill="#475569" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.7">2026 OUTPUT</text>
       <text x="40" y="236" fill="#059669" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8" font-weight="600">▲ 10.4× vs 2025</text>
     </g>
@@ -117,8 +117,8 @@
     <line x1="40" y1="358" x2="420" y2="358" stroke="#D4DFEE"/>
 
     <g clip-path="url(#plotClip)">
-      <polygon points="40,358 40.0,354.6 44.3,354.1 48.5,356.1 52.8,356.2 57.1,354.1 61.3,354.3 65.6,350.3 69.9,351.9 74.2,351.9 78.4,356.8 82.7,353.5 87.0,354.4 91.2,354.9 95.5,356.3 99.8,354.3 104.0,357.4 108.3,354.0 112.6,331.4 116.9,338.4 121.1,346.8 125.4,356.2 129.7,352.0 133.9,350.9 138.2,354.0 142.5,348.4 146.7,347.5 151.0,343.5 155.3,355.1 159.6,351.1 163.8,350.8 168.1,353.8 172.4,354.6 176.6,349.4 180.9,349.7 185.2,349.8 189.4,346.3 193.7,349.0 198.0,350.3 202.2,346.8 206.5,353.5 210.8,352.3 215.1,355.0 219.3,349.7 223.6,350.3 227.9,352.9 232.1,355.7 236.4,353.5 240.7,354.4 244.9,357.5 249.2,352.3 253.5,355.8 257.8,355.5 262.0,353.8 266.3,353.3 270.6,356.0 274.8,356.2 279.1,346.9 283.4,352.1 287.6,354.3 291.9,352.8 296.2,354.1 300.4,354.9 304.7,357.0 309.0,350.9 313.3,342.3 317.5,353.5 321.8,348.2 326.1,354.6 330.3,351.9 334.6,352.0 338.9,347.9 343.1,355.8 347.4,354.3 351.7,346.7 356.0,351.7 360.2,335.3 364.5,304.0 368.8,335.7 373.0,345.0 377.3,346.5 381.6,342.7 385.8,353.8 390.1,354.6 394.4,355.2 398.7,351.9 402.9,352.8 407.2,354.6 411.5,349.0 415.7,348.7 420.0,352.5 420,358" fill="url(#areaGrad)"/>
-      <polyline points="40.0,354.6 44.3,354.1 48.5,356.1 52.8,356.2 57.1,354.1 61.3,354.3 65.6,350.3 69.9,351.9 74.2,351.9 78.4,356.8 82.7,353.5 87.0,354.4 91.2,354.9 95.5,356.3 99.8,354.3 104.0,357.4 108.3,354.0 112.6,331.4 116.9,338.4 121.1,346.8 125.4,356.2 129.7,352.0 133.9,350.9 138.2,354.0 142.5,348.4 146.7,347.5 151.0,343.5 155.3,355.1 159.6,351.1 163.8,350.8 168.1,353.8 172.4,354.6 176.6,349.4 180.9,349.7 185.2,349.8 189.4,346.3 193.7,349.0 198.0,350.3 202.2,346.8 206.5,353.5 210.8,352.3 215.1,355.0 219.3,349.7 223.6,350.3 227.9,352.9 232.1,355.7 236.4,353.5 240.7,354.4 244.9,357.5 249.2,352.3 253.5,355.8 257.8,355.5 262.0,353.8 266.3,353.3 270.6,356.0 274.8,356.2 279.1,346.9 283.4,352.1 287.6,354.3 291.9,352.8 296.2,354.1 300.4,354.9 304.7,357.0 309.0,350.9 313.3,342.3 317.5,353.5 321.8,348.2 326.1,354.6 330.3,351.9 334.6,352.0 338.9,347.9 343.1,355.8 347.4,354.3 351.7,346.7 356.0,351.7 360.2,335.3 364.5,304.0 368.8,335.7 373.0,345.0 377.3,346.5 381.6,342.7 385.8,353.8 390.1,354.6 394.4,355.2 398.7,351.9 402.9,352.8 407.2,354.6 411.5,349.0 415.7,348.7 420.0,352.5" fill="none" stroke="#0284C7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="40,358 40.0,354.6 44.3,354.1 48.5,356.1 52.8,356.2 57.1,354.1 61.3,354.3 65.6,350.3 69.9,351.9 74.2,351.9 78.4,356.8 82.7,353.5 87.0,354.4 91.2,354.9 95.5,356.3 99.8,354.3 104.0,357.4 108.3,354.0 112.6,331.4 116.9,338.4 121.1,346.8 125.4,356.2 129.7,352.0 133.9,350.9 138.2,354.0 142.5,348.4 146.7,347.5 151.0,343.5 155.3,355.1 159.6,351.1 163.8,350.8 168.1,353.8 172.4,354.6 176.6,349.4 180.9,349.7 185.2,349.8 189.4,346.3 193.7,349.0 198.0,350.3 202.2,346.8 206.5,353.5 210.8,352.3 215.1,355.0 219.3,349.7 223.6,350.3 227.9,352.9 232.1,355.7 236.4,353.5 240.7,354.4 244.9,357.5 249.2,352.3 253.5,355.8 257.8,355.5 262.0,353.8 266.3,353.3 270.6,356.0 274.8,356.2 279.1,346.9 283.4,352.1 287.6,354.3 291.9,352.8 296.2,354.1 300.4,354.9 304.7,357.0 309.0,350.9 313.3,342.3 317.5,353.5 321.8,348.2 326.1,354.6 330.3,351.9 334.6,352.0 338.9,347.9 343.1,355.8 347.4,354.3 351.7,346.7 356.0,351.7 360.2,335.3 364.5,304.0 368.8,335.7 373.0,345.0 377.3,346.5 381.6,342.7 385.8,353.8 390.1,354.6 394.4,355.2 398.7,351.9 402.9,352.8 407.2,354.6 411.5,349.0 415.7,348.7 420.0,352.3 420,358" fill="url(#areaGrad)"/>
+      <polyline points="40.0,354.6 44.3,354.1 48.5,356.1 52.8,356.2 57.1,354.1 61.3,354.3 65.6,350.3 69.9,351.9 74.2,351.9 78.4,356.8 82.7,353.5 87.0,354.4 91.2,354.9 95.5,356.3 99.8,354.3 104.0,357.4 108.3,354.0 112.6,331.4 116.9,338.4 121.1,346.8 125.4,356.2 129.7,352.0 133.9,350.9 138.2,354.0 142.5,348.4 146.7,347.5 151.0,343.5 155.3,355.1 159.6,351.1 163.8,350.8 168.1,353.8 172.4,354.6 176.6,349.4 180.9,349.7 185.2,349.8 189.4,346.3 193.7,349.0 198.0,350.3 202.2,346.8 206.5,353.5 210.8,352.3 215.1,355.0 219.3,349.7 223.6,350.3 227.9,352.9 232.1,355.7 236.4,353.5 240.7,354.4 244.9,357.5 249.2,352.3 253.5,355.8 257.8,355.5 262.0,353.8 266.3,353.3 270.6,356.0 274.8,356.2 279.1,346.9 283.4,352.1 287.6,354.3 291.9,352.8 296.2,354.1 300.4,354.9 304.7,357.0 309.0,350.9 313.3,342.3 317.5,353.5 321.8,348.2 326.1,354.6 330.3,351.9 334.6,352.0 338.9,347.9 343.1,355.8 347.4,354.3 351.7,346.7 356.0,351.7 360.2,335.3 364.5,304.0 368.8,335.7 373.0,345.0 377.3,346.5 381.6,342.7 385.8,353.8 390.1,354.6 394.4,355.2 398.7,351.9 402.9,352.8 407.2,354.6 411.5,349.0 415.7,348.7 420.0,352.3" fill="none" stroke="#0284C7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <rect x="40" y="302" width="36" height="58" fill="url(#radarGrad)" class="radar"/>
     </g>
 
@@ -127,8 +127,8 @@
     <circle cx="364.5" cy="304.0" r="6.5" fill="#C85A3B" fill-opacity="0.22"/>
 
     <!-- Live endpoint beacon -->
-    <circle cx="420.0" cy="352.5" r="6" fill="#0EA5E9" fill-opacity="0.24" class="pulse"/>
-    <circle cx="420.0" cy="352.5" r="3" fill="#0EA5E9"/>
+    <circle cx="420.0" cy="352.3" r="6" fill="#0EA5E9" fill-opacity="0.24" class="pulse"/>
+    <circle cx="420.0" cy="352.3" r="3" fill="#0EA5E9"/>
 
     <text x="40" y="372" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8">2026-09-11</text>
     <text x="420" y="372" text-anchor="end" fill="#64748B" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="8.8">2026-12-09 UTC</text>
