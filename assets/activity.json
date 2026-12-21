@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "timezone": "UTC",
   "username": "cngvng",
   "source": "GitHub contribution calendar; counts follow profile visibility, including restricted aggregate contributions returned by GitHub. Not a count of commits alone.",
   "lifetime": {
-    "contributions": 10350,
+    "contributions": 10353,
     "currentStreakDays": 150,
     "longestStreakDays": 150
   },
   "yearToDate": {
     "year": 2026,
-    "contributions": 8519,
+    "contributions": 8522,
     "commitContributions": 27,
     "pullRequestContributions": 0,
     "issueContributions": 2,
     "reviewContributions": 0,
-    "restrictedContributions": 8485
+    "restrictedContributions": 8488
   },
   "annualCalendars": [
     {
@@ -40,14 +40,10 @@
     },
     {
       "year": 2026,
-      "contributions": 8519
+      "contributions": 8522
     }
   ],
   "recentDays": [
-    {
-      "date": "2026-09-22",
-      "count": 30
-    },
     {
       "date": "2026-09-23",
       "count": 26
@@ -402,7 +398,11 @@
     },
     {
       "date": "2026-12-20",
-      "count": 5
+      "count": 8
+    },
+    {
+      "date": "2026-12-21",
+      "count": 0
     }
   ]
 }
